@@ -18,7 +18,7 @@ jobs:
         with:
           name: files
           path: tmp
-      # The key is forced on the server to rrsync (write-only) rooted at /var/www/wave-function-collapse.ferrybig.nl/latest,
+      # The key is forced on the server to rrsync (write-only) rooted at /var/www/wfc-example.ferrybig.nl/latest,
       # so TARGET is "." (the root of that directory).
       - name: ssh publish
         uses: easingthemes/ssh-deploy@01a39e33483634cbd7ac99020c55b72ca7f098fe
